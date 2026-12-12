@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أجهزة مستعملة للبيع</title>
-<meta name="claude:search" content="صفحة هبوط بالعربي لبيع أجهزة مستعملة: تجميعات كمبيوتر مستعملة، شاشات، هيدسيتات، كاميرات مراقبة، ويدات بلايستيشن 5. واجهة ملونة بأزرق سماوي وبرتقالي مع رسم لجهاز كمبيوتر وهيدسيت ويدة، وبطاقات منتجات فيها الصورة والمواصفات والحالة. Used electronics landing page, second-hand gaming gear store, product catalog.">
+<meta name="claude:search" content="صفحة هبوط بالعربي لبيع أجهزة مستعملة: تجميعات كمبيوتر مستعملة، شاشات، هيدسيتات، كاميرات مراقبة، ويدات بلايستيشن 5. واجهة ملونة بأزرق سماوي وبرتقالي مع رسم لجهاز كمبيوتر وهيدسيت ويدة، وبطاقات منتجات فيها الصورة والمواصفات والحالة والسعر. Used electronics landing page, second-hand gaming gear store, product catalog.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
@@ -222,31 +222,31 @@ const groups=[
 
 /* من ملف inventory_data-v2.json: تفاصيل البيع فقط */
 const pcs=[
- {cpu:'AMD Ryzen 5 5600 series',mb:'B450',gpu:'RTX 2060 Super',ram:'16GB',os:'Windows 10 Pro'},
- {cpu:'AMD Ryzen 5 5600 series',mb:'B450',gpu:'Gainward GeForce GTX 1660 Ti Ghost 6GB GDDR6',ram:'16GB',sto:'256GB SSD + 4TB HDD',os:'Windows 10 Pro'},
- {cpu:'AMD Ryzen 5 5600G',mb:'ASRock B450M Steel Legend',gpu:'Gainward GeForce GTX 1660 Ti Ghost 6GB GDDR6',ram:'16GB',sto:'256GB SSD + 4TB HDD',psu:'Xigmatek 600W',os:'Windows 10 Pro'},
- {cpu:'AMD Ryzen 7 3700X (8 Cores / 16 Threads @ 3.60GHz)',mb:'Gigabyte B450 AORUS ELITE',gpu:'Palit GeForce RTX 3080',ram:'16GB G.Skill Trident Z RGB',sto:'256GB M.2 SSD + 4TB HDD',psu:'Rocket 750W',os:'Windows 10 Pro'},
- {cpu:'AMD Ryzen 7 5800X',mb:'MSI B550-A PRO',gpu:'RTX 3080 Ti',ram:'16GB',sto:'256GB M.2 SSD + 4TB HDD',psu:'Corsair 1000W 80+ Gold',os:'Windows 10 Pro'}
+ {price:'750,000',cpu:'AMD Ryzen 5 5600 series',mb:'B450',gpu:'RTX 2060 Super',ram:'16GB',os:'Windows 10 Pro'},
+ {price:'600,000',cpu:'AMD Ryzen 5 5600 series',mb:'B450',gpu:'Gainward GeForce GTX 1660 Ti Ghost 6GB GDDR6',ram:'16GB',sto:'256GB SSD + 4TB HDD',os:'Windows 10 Pro'},
+ {price:'600,000',cpu:'AMD Ryzen 5 5600G',mb:'ASRock B450M Steel Legend',gpu:'Gainward GeForce GTX 1660 Ti Ghost 6GB GDDR6',ram:'16GB',sto:'256GB SSD + 4TB HDD',psu:'Xigmatek 600W',os:'Windows 10 Pro'},
+ {price:'1,300,000',cpu:'AMD Ryzen 7 3700X (8 Cores / 16 Threads @ 3.60GHz)',mb:'Gigabyte B450 AORUS ELITE',gpu:'Palit GeForce RTX 3080',ram:'16GB G.Skill Trident Z RGB',sto:'256GB M.2 SSD + 4TB HDD',psu:'Rocket 750W',os:'Windows 10 Pro'},
+ {price:'1,500,000',cpu:'AMD Ryzen 7 5800X',mb:'MSI B550-A PRO',gpu:'RTX 3080 Ti',ram:'16GB',sto:'256GB M.2 SSD + 4TB HDD',psu:'Corsair 1000W 80+ Gold',os:'Windows 10 Pro'}
 ];
 const mons=[
- {brand:'AOC',size:'27',ok:false,issues:['تطفي وترجع 60Hz من تنحط على 144Hz','خط أو خدش واضح بالنص الفوقاني من الشاشة']},
- {brand:'',size:'27',ok:false,issues:['خطوط أفقية مثل الزيبرا تطلع على الشاشة']},
- {brand:'AOC',ok:false,issues:['تطفي وما تشتغل على 144Hz (ترجع 60Hz)']},
- {brand:'AOC',ok:true,issues:[]}
+ {price:'50,000',brand:'AOC',size:'27',ok:false,issues:['تطفي وترجع 60Hz من تنحط على 144Hz','خط أو خدش واضح بالنص الفوقاني من الشاشة']},
+ {price:'50,000',brand:'',size:'27',ok:false,issues:['خطوط أفقية مثل الزيبرا تطلع على الشاشة']},
+ {price:'50,000',brand:'AOC',ok:false,issues:['تطفي وما تشتغل على 144Hz (ترجع 60Hz)']},
+ {price:'180,000',brand:'AOC',ok:true,issues:[]}
 ];
 const short=c=>c.replace(/^AMD /,'').replace(/ series$/,'').replace(/ \(.*$/,'');
 const sp=(l,v)=>v?[[l,v]]:[];
 
 const products=[
- ...pcs.map(p=>({group:'pc',name:'تجميعة '+short(p.cpu)+(p.gpu?' + '+p.gpu.replace(/^(Gainward|Palit) GeForce /,'').replace(/ Ghost.*$/,''):''),specs:[...sp('المعالج',p.cpu),...sp('البورد',p.mb),...sp('كرت الشاشة',p.gpu),...sp('الرام',p.ram),...sp('التخزين',p.sto),...sp('الباور',p.psu),...sp('النظام',p.os)]})),
- ...mons.map(m=>({group:'mon',name:'شاشة '+(m.brand?m.brand+' ':'')+(m.size?m.size+' إنش ':'')+'144Hz',specs:[...sp('الحجم',m.size&&m.size+' إنش'),['اللوحة','VA'],['الدقة','1920x1080 (FHD)'],['التحديث','144Hz'],['الستاند','بدون ستاند'],...m.issues.map(i=>['العطل',i])],condition:(m.ok?'سليمة':'بيها عطل')+'، بدون ستاند',bad:!m.ok,nophoto:true}))
+ ...pcs.map(p=>({group:'pc',name:'تجميعة '+short(p.cpu)+(p.gpu?' + '+p.gpu.replace(/^(Gainward|Palit) GeForce /,'').replace(/ Ghost.*$/,''):''),specs:[...sp('المعالج',p.cpu),...sp('البورد',p.mb),...sp('كرت الشاشة',p.gpu),...sp('الرام',p.ram),...sp('التخزين',p.sto),...sp('الباور',p.psu),...sp('النظام',p.os)],price:p.price})),
+ ...mons.map(m=>({group:'mon',name:'شاشة '+(m.brand?m.brand+' ':'')+(m.size?m.size+' إنش ':'')+'144Hz',specs:[...sp('الحجم',m.size&&m.size+' إنش'),['اللوحة','VA'],['الدقة','1920x1080 (FHD)'],['التحديث','144Hz'],['الستاند','بدون ستاند'],...m.issues.map(i=>['العطل',i])],condition:(m.ok?'سليمة':'بيها عطل')+'، بدون ستاند',bad:!m.ok,price:m.price,nophoto:true}))
 ,
- {group:'headset',name:'هيدسيت HyperX Cloud II سلكي (أحمر)',specs:[['النوع','سلكي، فوق الأذن'],['الصوت','Virtual 7.1 Surround'],['السماعات','53mm'],['المايك','قابل للفصل، عازل للضوضاء'],['التوافق','PC، PS5، PS4، Xbox، Switch، موبايل'],['المتوفر','11 قطعة']],photo:'hyperx-cloud-ii.jpg',photoNote:'صورة المنتج من الشركة'},
- {group:'headset',name:'هيدسيت Corsair VOID RGB ELITE لاسلكي (أبيض)',specs:[['النوع','لاسلكي 2.4GHz'],['الصوت','7.1 Surround'],['السماعات','50mm'],['المتوفر','قطعة وحدة']],condition:'مستعمل حوالي 4 سنين، حالته مو ممتازة',bad:true,photo:'corsair-void-elite-white.jpg',photoNote:'صورة المنتج من الشركة'},
- {group:'ps5',name:'يد بلايستيشن 5 DualSense',specs:[['المتوفر','40 قطعة'],['ملاحظة','البيع يدات فقط، الجهاز مو ضمن البيع']],photo:'ps5-dualsense.jpg',photoNote:'صورة المنتج من الشركة'}];
+ {group:'headset',name:'هيدسيت HyperX Cloud II سلكي (أحمر)',specs:[['النوع','سلكي، فوق الأذن'],['الصوت','Virtual 7.1 Surround'],['السماعات','53mm'],['المايك','قابل للفصل، عازل للضوضاء'],['التوافق','PC، PS5، PS4، Xbox، Switch، موبايل'],['المتوفر','11 قطعة']],price:'50,000',photo:'hyperx-cloud-ii.jpg',photoNote:'صورة المنتج من الشركة'},
+ {group:'headset',name:'هيدسيت Corsair VOID RGB ELITE لاسلكي (أبيض)',specs:[['النوع','لاسلكي 2.4GHz'],['الصوت','7.1 Surround'],['السماعات','50mm'],['المتوفر','قطعة وحدة']],condition:'مستعمل حوالي 4 سنين، حالته مو ممتازة',bad:true,price:'75,000',photo:'corsair-void-elite-white.jpg',photoNote:'صورة المنتج من الشركة'},
+ {group:'ps5',name:'يد بلايستيشن 5 DualSense',specs:[['المتوفر','40 قطعة'],['ملاحظة','البيع يدات فقط، الجهاز مو ضمن البيع']],photo:'ps5-dualsense.jpg',photoNote:'صورة المنتج من الشركة',noprice:true}];
 
 /* الخانات الفاضية لحد ما يوصل المحتوى */
-const blank={name:'اسم المنتج',specs:['المواصفة الأولى','المواصفة الثانية','المواصفة الثالثة'],condition:'الحالة'};
+const blank={name:'اسم المنتج',specs:['المواصفة الأولى','المواصفة الثانية','المواصفة الثالثة'],condition:'الحالة',price:''};
 
 /* التواصل */
 
@@ -259,6 +259,7 @@ const card=(p,g,empty)=>`<article class="card">
   <ul class="specs ${empty?'blank':''}">${(p.specs||[]).map(s=>Array.isArray(s)?`<li class="${s[0]==='العطل'?'bad':''}"><span><b>${esc(s[0])}:</b> <bdi>${esc(s[1])}</bdi></span></li>`:`<li>${esc(s)}</li>`).join('')}</ul>
   <div class="meta">
    ${p.condition?`<span class="cond ${empty?'blank':''}${p.bad?' warn':''}">${esc(p.condition)}</span>`:'<span></span>'}
+   ${p.noprice?'':`<span class="price ${empty||!p.price?'blank':''}">${p.price?esc(p.price)+' <small>د.ع</small>':(empty?'السعر':'السعر يُضاف')}</span>`}
   </div>
  </div>
 </article>`;
