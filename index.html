@@ -242,7 +242,8 @@ const products=[
  ...mons.map(m=>({group:'mon',name:'شاشة '+(m.brand?m.brand+' ':'')+(m.size?m.size+' إنش ':'')+'144Hz',specs:[...sp('الحجم',m.size&&m.size+' إنش'),['اللوحة','VA'],['الدقة','1920x1080 (FHD)'],['التحديث','144Hz'],['الستاند','بدون ستاند'],...m.issues.map(i=>['العطل',i])],condition:(m.ok?'سليمة':'بيها عطل')+'، بدون ستاند',bad:!m.ok,price:m.price,nophoto:true}))
 ,
  {group:'headset',name:'هيدسيت HyperX Cloud II سلكي (أحمر)',specs:[['النوع','سلكي، فوق الأذن'],['الصوت','Virtual 7.1 Surround'],['السماعات','53mm'],['المايك','قابل للفصل، عازل للضوضاء'],['التوافق','PC، PS5، PS4، Xbox، Switch، موبايل'],['المتوفر','11 قطعة']],price:'50,000',photo:'hyperx-cloud-ii.jpg',photoNote:'صورة المنتج من الشركة'},
- {group:'headset',name:'هيدسيت Corsair VOID RGB ELITE لاسلكي (أبيض)',specs:[['النوع','لاسلكي 2.4GHz'],['الصوت','7.1 Surround'],['السماعات','50mm'],['المتوفر','قطعة وحدة']],condition:'مستعمل حوالي 4 سنين، حالته مو ممتازة',bad:true,price:'75,000',photo:'corsair-void-elite-white.jpg',photoNote:'صورة المنتج من الشركة'}];
+ {group:'headset',name:'هيدسيت Corsair VOID RGB ELITE لاسلكي (أبيض)',specs:[['النوع','لاسلكي 2.4GHz'],['الصوت','7.1 Surround'],['السماعات','50mm'],['المتوفر','قطعة وحدة']],condition:'مستعمل حوالي 4 سنين، حالته مو ممتازة',bad:true,price:'75,000',photo:'corsair-void-elite-white.jpg',photoNote:'صورة المنتج من الشركة'},
+ {group:'ps5',name:'يد بلايستيشن 5 DualSense',specs:[['المتوفر','40 قطعة'],['ملاحظة','البيع يدات فقط، الجهاز مو ضمن البيع']],photo:'ps5-dualsense.jpg',photoNote:'صورة المنتج من الشركة',noprice:true}];
 
 /* الخانات الفاضية لحد ما يوصل المحتوى */
 const blank={name:'اسم المنتج',specs:['المواصفة الأولى','المواصفة الثانية','المواصفة الثالثة'],condition:'الحالة',price:''};
@@ -258,7 +259,7 @@ const card=(p,g,empty)=>`<article class="card">
   <ul class="specs ${empty?'blank':''}">${(p.specs||[]).map(s=>Array.isArray(s)?`<li class="${s[0]==='العطل'?'bad':''}"><span><b>${esc(s[0])}:</b> <bdi>${esc(s[1])}</bdi></span></li>`:`<li>${esc(s)}</li>`).join('')}</ul>
   <div class="meta">
    ${p.condition?`<span class="cond ${empty?'blank':''}${p.bad?' warn':''}">${esc(p.condition)}</span>`:'<span></span>'}
-   <span class="price ${empty||!p.price?'blank':''}">${p.price?esc(p.price)+' <small>د.ع</small>':(empty?'السعر':'السعر يُضاف')}</span>
+   ${p.noprice?'':`<span class="price ${empty||!p.price?'blank':''}">${p.price?esc(p.price)+' <small>د.ع</small>':(empty?'السعر':'السعر يُضاف')}</span>`}
   </div>
  </div>
 </article>`;
