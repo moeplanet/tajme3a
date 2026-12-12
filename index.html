@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أجهزة مستعملة للبيع</title>
+<meta name="claude:search" content="صفحة هبوط بالعربي لبيع أجهزة مستعملة: تجميعات كمبيوتر مستعملة، شاشات، هيدسيتات، كاميرات مراقبة، ويدات بلايستيشن 5. واجهة ملونة بأزرق سماوي وبرتقالي مع رسم لجهاز كمبيوتر وهيدسيت ويدة، وبطاقات منتجات فيها الصورة والمواصفات والحالة والسعر، وقسم للتواصل. Used electronics landing page, second-hand gaming gear store, product catalog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sky:light-dark(#4fb3e8,#123f5e);--sky2:light-dark(#8fd0f2,#1a5478);
+--bg:light-dark(#ffffff,#0b1726);--card:light-dark(#f3f9fd,#12233a);
+--ink:light-dark(#10223a,#eef5fb);--soft:light-dark(#4a5d75,#a9bdd1);
+--line:light-dark(#d5e6f2,#22395a);--hot:#ff7a1a;--deep:#10223a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--sky);border-bottom:2px solid var(--deep)}
+nav .wrap{display:flex;align-items:center;gap:12px;padding:10px max(5vw,16px);max-width:none}
+.logo{font:900 20px Alexandria,sans-serif;color:var(--deep);text-decoration:none;display:flex;align-items:center;gap:8px;flex:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--hot);display:grid;place-items:center;color:#fff;font-style:normal;font-size:16px;border:2px solid var(--deep)}
+:root[data-theme=dark] .logo,:root:not([data-theme=light]) .logo{color:light-dark(#10223a,#fff)}
+.links{display:flex;gap:6px;overflow-x:auto;margin-inline-start:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:9px 14px;border-radius:999px;color:light-dark(#10223a,#eef5fb)}
+.links a:hover,.links a:focus-visible{background:var(--deep);color:#fff;outline:none}
+.links a.cta{background:var(--hot);color:#fff;border:2px solid var(--deep)}
+
+/* hero */
+.hero{background:var(--sky);padding-block:clamp(28px,5vw,64px) 0;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,4vw,48px);align-items:end}
+.hero .txt{padding-bottom:clamp(28px,5vw,72px);color:light-dark(#10223a,#fff)}
+.tag{display:inline-block;background:var(--deep);color:#fff;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,6.4vw,76px);font-weight:900;letter-spacing:-.01em}
+.hero h1 b{display:block;color:var(--deep);-webkit-text-stroke:0}
+:root:not([data-theme=light]) .hero h1 b{color:light-dark(#10223a,#ff9d55)}
+:root[data-theme=dark] .hero h1 b{color:#ff9d55}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:30em;margin:18px 0 26px;opacity:.9}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid var(--deep);box-shadow:4px 4px 0 var(--deep);transition:transform .15s,box-shadow .15s}
+.btn:hover,.btn:focus-visible{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--deep);outline:none}
+.btn.hot{background:var(--hot);color:#fff}
+.btn.plain{background:#fff;color:#10223a}
+.art{align-self:end;margin-bottom:-4px}
+.art svg{width:100%;height:auto;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips a{text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:10px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.08));color:inherit}
+
+/* strip */
+.strip{background:var(--deep);color:#fff;display:flex;gap:clamp(18px,4vw,56px);justify-content:center;flex-wrap:wrap;padding:16px max(5vw,16px);font-weight:600}
+.strip span{display:flex;align-items:center;gap:8px}
+.strip span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--hot)}
+
+/* groups */
+.group{border-bottom:1px solid var(--line)}
+.ghead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;margin-bottom:28px}
+.gicon{width:64px;height:64px;border-radius:18px;background:var(--sky);display:grid;place-items:center;border:2px solid var(--deep)}
+.gicon svg{width:40px;height:40px}
+.ghead h2{font-size:clamp(28px,3.8vw,44px);font-weight:900}
+.ghead p{margin:4px 0 0;color:var(--soft)}
+.count{font:900 clamp(36px,5vw,60px)/1 Alexandria,sans-serif;color:var(--hot)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,var(--sky2) 0 14px,var(--sky) 14px 28px);display:grid;place-items:center;position:relative}
+.ph svg{width:38%;opacity:.9}
+.ph img{width:100%;height:100%;object-fit:contain;background:#fff;position:absolute;inset:0;padding:6px}
+.ph em{position:absolute;bottom:10px;right:10px;font-style:normal;font-size:13px;font-weight:600;background:var(--deep);color:#fff;padding:4px 10px;border-radius:8px}
+.body{padding:18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.body h3{font-size:19px;font-weight:700}
+.blank{color:var(--soft);font-weight:500}
+.specs{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
+.specs li{display:flex;gap:8px;align-items:baseline}
+.specs li::before{content:"";flex:none;width:6px;height:6px;border-radius:2px;background:var(--hot);transform:translateY(-2px)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);flex-wrap:wrap}
+.cond{font-size:14px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--bg);border:1.5px solid var(--line)}
+.price{font:900 22px Alexandria,sans-serif}
+.price small{font:500 14px "IBM Plex Sans Arabic",sans-serif;color:var(--soft)}
+.specs b{font-weight:600}
+.specs bdi{direction:ltr;unicode-bidi:isolate}
+.specs li.bad{color:light-dark(#b8420a,#ffb27a)}
+.cond.warn{background:var(--hot);color:#fff;border-color:var(--hot)}
+.note{font-size:14px;color:var(--soft);margin:18px 0 0}
+
+footer{background:var(--deep);color:#c8d6e5;text-align:center;padding:22px 16px;font-size:14px}
+
+@media (max-width:760px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .txt{padding-bottom:8px}
+ .art{max-width:520px;margin-inline:auto;width:100%}
+ .links a:not(.cta){display:none}
+ .ghead{grid-template-columns:auto minmax(0,1fr)}
+ .count{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <a class="logo" href="#top">للبيع</a>
+ <div class="links">
+  <a href="#pc">تجميعات</a><a href="#mon">شاشات</a><a href="#headset">هيدسيتات</a><a href="#cam">كاميرات</a><a href="#ps5">يدات PS5</a>
+  <a class="cta" href="#pc">الأجهزة</a>
+ </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div class="txt">
+  <span class="tag">بيع أجهزة مستعملة</span>
+  <h1>أجهزة مستعملة<b>للبيع</b></h1>
+  <p>تجميعات مستعملة، شاشات، هيدسيتات، كاميرات مراقبة ويدات بلايستيشن 5. كل قطعة بمواصفاتها وحالتها.</p>
+  <div class="btns">
+   <a class="btn hot" href="#pc">شوف الأجهزة</a>
+  </div>
+  <div class="chips" id="chips"></div>
+ </div>
+ <div class="art" aria-hidden="true">
+  <svg viewBox="0 0 640 460" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b3352"/><stop offset="1" stop-color="#0c1a2c"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb070"/><stop offset="1" stop-color="#ff5e1a"/></linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e6f0"/></linearGradient>
+   </defs>
+   <!-- desk -->
+   <rect x="0" y="410" width="640" height="50" fill="#10223a"/>
+   <ellipse cx="300" cy="412" rx="300" ry="10" fill="#0a1626" opacity=".6"/>
+   <!-- PC tower -->
+   <g>
+    <ellipse cx="300" cy="410" rx="150" ry="12" fill="#0a1626" opacity=".55"/>
+    <rect x="170" y="60" width="250" height="350" rx="18" fill="#10223a"/>
+    <rect x="182" y="72" width="226" height="326" rx="10" fill="url(#glass)"/>
+    <path d="M182 72h120L210 398h-28z" fill="#fff" opacity=".06"/>
+    <!-- motherboard -->
+    <rect x="200" y="92" width="150" height="160" rx="6" fill="#16304d"/>
+    <rect x="228" y="118" width="54" height="54" rx="6" fill="#0b1726" stroke="#ff7a1a" stroke-width="2"/>
+    <circle cx="255" cy="145" r="16" fill="#1f3d60"/><circle cx="255" cy="145" r="6" fill="#ff7a1a"/>
+    <rect x="300" y="110" width="8" height="70" rx="3" fill="#ff7a1a"/><rect x="314" y="110" width="8" height="70" rx="3" fill="#ff7a1a" opacity=".7"/>
+    <!-- GPU -->
+    <rect x="200" y="270" width="190" height="42" rx="6" fill="#0b1726"/>
+    <rect x="200" y="270" width="190" height="6" rx="3" fill="url(#glow)"/>
+    <circle cx="245" cy="291" r="13" fill="#1a3554"/><circle cx="295" cy="291" r="13" fill="#1a3554"/><circle cx="345" cy="291" r="13" fill="#1a3554"/>
+    <!-- fans -->
+    <g fill="none" stroke="url(#glow)" stroke-width="5">
+     <circle cx="378" cy="118" r="22"/><circle cx="378" cy="180" r="22"/><circle cx="378" cy="242" r="22"/>
+    </g>
+    <g fill="#ff7a1a" opacity=".85"><circle cx="378" cy="118" r="5"/><circle cx="378" cy="180" r="5"/><circle cx="378" cy="242" r="5"/></g>
+    <!-- PSU -->
+    <rect x="200" y="330" width="190" height="52" rx="6" fill="#16304d"/>
+    <rect x="212" y="344" width="60" height="6" rx="3" fill="#2a4a70"/><rect x="212" y="358" width="40" height="6" rx="3" fill="#2a4a70"/>
+    <rect x="170" y="60" width="250" height="14" rx="7" fill="#1d3858"/>
+   </g>
+   <!-- headset hanging on tower -->
+   <g>
+    <path d="M150 120c0-70 120-100 180-60" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M150 120c0-70 120-100 180-60" fill="none" stroke="#d9e6f0" stroke-width="5" stroke-linecap="round" transform="translate(0 6)"/>
+    <rect x="118" y="112" width="58" height="92" rx="26" fill="url(#pad)" stroke="#10223a" stroke-width="4"/>
+    <rect x="132" y="128" width="30" height="60" rx="14" fill="#ff7a1a"/>
+    <path d="M128 196c-8 30 6 54 30 60" fill="none" stroke="#10223a" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="160" cy="257" r="7" fill="#10223a"/>
+   </g>
+   <!-- security camera -->
+   <g>
+    <rect x="512" y="40" width="70" height="16" rx="6" fill="#10223a"/>
+    <rect x="538" y="52" width="16" height="36" fill="#10223a"/>
+    <g transform="rotate(-14 540 110)">
+     <rect x="466" y="86" width="130" height="54" rx="14" fill="url(#pad)" stroke="#10223a" stroke-width="4"/>
+     <rect x="440" y="94" width="34" height="38" rx="8" fill="#10223a"/>
+     <circle cx="452" cy="113" r="11" fill="#1f3d60"/><circle cx="452" cy="113" r="5" fill="#ff7a1a"/>
+     <circle cx="578" cy="104" r="4" fill="#ff3b3b"/>
+    </g>
+   </g>
+   <!-- PS5 controller on desk -->
+   <g transform="translate(420 300)">
+    <ellipse cx="95" cy="112" rx="100" ry="9" fill="#0a1626" opacity=".55"/>
+    <path d="M30 22c20-14 120-14 140 0 18 12 28 50 26 74-2 18-20 22-32 10l-22-24H58l-22 24c-12 12-30 8-32-10-2-24 8-62 26-74z" fill="url(#pad)" stroke="#10223a" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M62 14h76l-6 34H68z" fill="#10223a"/>
+    <path d="M72 18h56" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#10223a"><rect x="26" y="42" width="8" height="24" rx="2"/><rect x="18" y="50" width="24" height="8" rx="2"/></g>
+    <g fill="none" stroke="#10223a" stroke-width="3"><circle cx="164" cy="42" r="5"/><circle cx="176" cy="54" r="5"/><circle cx="152" cy="54" r="5"/><circle cx="164" cy="66" r="5"/></g>
+    <circle cx="74" cy="74" r="12" fill="#10223a"/><circle cx="126" cy="74" r="12" fill="#10223a"/>
+    <circle cx="74" cy="72" r="5" fill="#2a4a70"/><circle cx="126" cy="72" r="5" fill="#2a4a70"/>
+   </g>
+  </svg>
+ </div>
+</div></header>
+
+
+<main id="groups"></main>
+
+<footer>أجهزة مستعملة للبيع</footer>
+
+<script>
+{
+const ic={
+ pc:'<svg viewBox="0 0 40 40" fill="none" stroke="#10223a" stroke-width="3" stroke-linejoin="round"><rect x="10" y="3" width="20" height="34" rx="3"/><circle cx="20" cy="13" r="4" stroke="#ff7a1a"/><circle cx="20" cy="25" r="4" stroke="#ff7a1a"/></svg>',
+ headset:'<svg viewBox="0 0 40 40" fill="none" stroke="#10223a" stroke-width="3" stroke-linecap="round"><path d="M7 24V20a13 13 0 0 1 26 0v4"/><rect x="4" y="22" width="8" height="12" rx="3" fill="#ff7a1a"/><rect x="28" y="22" width="8" height="12" rx="3" fill="#ff7a1a"/></svg>',
+ cam:'<svg viewBox="0 0 40 40" fill="none" stroke="#10223a" stroke-width="3" stroke-linejoin="round"><path d="M4 6h14v6"/><rect x="8" y="12" width="26" height="12" rx="4" transform="rotate(12 21 18)"/><circle cx="12" cy="18" r="3" fill="#ff7a1a" stroke="none"/><path d="M22 27v8h10"/></svg>',
+ mon:'<svg viewBox="0 0 40 40" fill="none" stroke="#10223a" stroke-width="3" stroke-linejoin="round"><rect x="4" y="6" width="32" height="21" rx="3"/><path d="M20 27v6M13 34h14"/><path d="M9 22l7-7 5 4 6-7" stroke="#ff7a1a"/></svg>',
+ ps5:'<svg viewBox="0 0 40 40" fill="none" stroke="#10223a" stroke-width="3" stroke-linejoin="round"><path d="M9 12c5-3 17-3 22 0 4 3 6 12 5 17-1 3-4 3-6 1l-4-4H14l-4 4c-2 2-5 2-6-1-1-5 1-14 5-17z"/><circle cx="14" cy="20" r="2" fill="#ff7a1a" stroke="none"/><circle cx="26" cy="20" r="2" fill="#ff7a1a" stroke="none"/></svg>',
+ wa:'<svg viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="2.2"><path d="M5 21l1.4-4A9 9 0 1 1 10 20.4z"/><path d="M10 9.5c0 3.5 3 6.5 6.5 6.5" stroke="#ff7a1a"/></svg>',
+ ig:'<svg viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="2.2"><rect x="4" y="4" width="18" height="18" rx="5"/><circle cx="13" cy="13" r="4" stroke="#ff7a1a"/><circle cx="18.5" cy="7.5" r="1" fill="#fff"/></svg>',
+ pin:'<svg viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="2.2"><path d="M13 23s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="13" cy="11" r="2.5" stroke="#ff7a1a"/></svg>'
+};
+
+/* المجموعات */
+const groups=[
+ {id:'pc',name:'تجميعات مستعملة',sub:''},
+ {id:'mon',name:'شاشات',sub:'27 إنش، 144 هيرتز، بدون ستاند'},
+ {id:'headset',name:'هيدسيتات',sub:''},
+ {id:'cam',name:'كاميرات مراقبة',sub:''},
+ {id:'ps5',name:'يدات بلايستيشن 5',sub:''}
+];
+
+/* من ملف inventory_data-v2.json: تفاصيل البيع فقط */
+const pcs=[
+ {price:'750,000',cpu:'AMD Ryzen 5 5600 series',mb:'B450',gpu:'RTX 2060 Super',ram:'16GB',os:'Windows 10 Pro'},
+ {price:'600,000',cpu:'AMD Ryzen 5 5600 series',mb:'B450',gpu:'Gainward GeForce GTX 1660 Ti Ghost 6GB GDDR6',ram:'16GB',sto:'256GB SSD + 4TB HDD',os:'Windows 10 Pro'},
+ {price:'600,000',cpu:'AMD Ryzen 5 5600G',mb:'ASRock B450M Steel Legend',gpu:'Gainward GeForce GTX 1660 Ti Ghost 6GB GDDR6',ram:'16GB',sto:'256GB SSD + 4TB HDD',psu:'Xigmatek 600W',os:'Windows 10 Pro'},
+ {price:'1,300,000',cpu:'AMD Ryzen 7 3700X (8 Cores / 16 Threads @ 3.60GHz)',mb:'Gigabyte B450 AORUS ELITE',gpu:'Palit GeForce RTX 3080',ram:'16GB G.Skill Trident Z RGB',sto:'256GB M.2 SSD + 4TB HDD',psu:'Rocket 750W',os:'Windows 10 Pro'},
+ {price:'1,500,000',cpu:'AMD Ryzen 7 5800X',mb:'MSI B550-A PRO',gpu:'RTX 3080 Ti',ram:'16GB',sto:'256GB M.2 SSD + 4TB HDD',psu:'Corsair 1000W 80+ Gold',os:'Windows 10 Pro'}
+];
+const mons=[
+ {price:'50,000',brand:'AOC',size:'27',ok:false,issues:['تطفي وترجع 60Hz من تنحط على 144Hz','خط أو خدش واضح بالنص الفوقاني من الشاشة']},
+ {price:'50,000',brand:'',size:'27',ok:false,issues:['خطوط أفقية مثل الزيبرا تطلع على الشاشة']},
+ {price:'50,000',brand:'AOC',ok:false,issues:['تطفي وما تشتغل على 144Hz (ترجع 60Hz)']},
+ {price:'180,000',brand:'AOC',ok:true,issues:[]}
+];
+const short=c=>c.replace(/^AMD /,'').replace(/ series$/,'').replace(/ \(.*$/,'');
+const sp=(l,v)=>v?[[l,v]]:[];
+
+const products=[
+ ...pcs.map(p=>({group:'pc',name:'تجميعة '+short(p.cpu)+(p.gpu?' + '+p.gpu.replace(/^(Gainward|Palit) GeForce /,'').replace(/ Ghost.*$/,''):''),specs:[...sp('المعالج',p.cpu),...sp('البورد',p.mb),...sp('كرت الشاشة',p.gpu),...sp('الرام',p.ram),...sp('التخزين',p.sto),...sp('الباور',p.psu),...sp('النظام',p.os)],price:p.price})),
+ ...mons.map(m=>({group:'mon',name:'شاشة '+(m.brand?m.brand+' ':'')+(m.size?m.size+' إنش ':'')+'144Hz',specs:[...sp('الحجم',m.size&&m.size+' إنش'),['اللوحة','VA'],['الدقة','1920x1080 (FHD)'],['التحديث','144Hz'],['الستاند','بدون ستاند'],...m.issues.map(i=>['العطل',i])],condition:(m.ok?'سليمة':'بيها عطل')+'، بدون ستاند',bad:!m.ok,price:m.price,nophoto:true}))
+,
+ {group:'headset',name:'هيدسيت HyperX Cloud II سلكي (أحمر)',specs:[['النوع','سلكي، فوق الأذن'],['الصوت','Virtual 7.1 Surround'],['السماعات','53mm'],['المايك','قابل للفصل، عازل للضوضاء'],['التوافق','PC، PS5، PS4، Xbox، Switch، موبايل'],['المتوفر','11 قطعة']],price:'50,000',photo:'hyperx-cloud-ii.jpg',photoNote:'صورة المنتج من الشركة'},
+ {group:'headset',name:'هيدسيت Corsair VOID RGB ELITE لاسلكي (أبيض)',specs:[['النوع','لاسلكي 2.4GHz'],['الصوت','7.1 Surround'],['السماعات','50mm'],['المتوفر','قطعة وحدة']],condition:'مستعمل حوالي 4 سنين، حالته مو ممتازة',bad:true,price:'75,000',photo:'corsair-void-elite-white.jpg',photoNote:'صورة المنتج من الشركة'}];
+
+/* الخانات الفاضية لحد ما يوصل المحتوى */
+const blank={name:'اسم المنتج',specs:['المواصفة الأولى','المواصفة الثانية','المواصفة الثالثة'],condition:'الحالة',price:''};
+
+/* التواصل */
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const card=(p,g,empty)=>`<article class="card">
+ <div class="ph">${p.photo?`<img src="${esc(p.photo)}" alt="${esc(p.name)}">`:ic[g.id]}${p.nophoto?'':`<em>${p.photo?esc(p.photoNote||g.name):'الصورة تُضاف'}</em>`}</div>
+ <div class="body">
+  <h3 class="${empty?'blank':''}">${esc(p.name)}</h3>
+  <ul class="specs ${empty?'blank':''}">${(p.specs||[]).map(s=>Array.isArray(s)?`<li class="${s[0]==='العطل'?'bad':''}"><span><b>${esc(s[0])}:</b> <bdi>${esc(s[1])}</bdi></span></li>`:`<li>${esc(s)}</li>`).join('')}</ul>
+  <div class="meta">
+   ${p.condition?`<span class="cond ${empty?'blank':''}${p.bad?' warn':''}">${esc(p.condition)}</span>`:'<span></span>'}
+   <span class="price ${empty||!p.price?'blank':''}">${p.price?esc(p.price)+' <small>د.ع</small>':(empty?'السعر':'السعر يُضاف')}</span>
+  </div>
+ </div>
+</article>`;
+
+document.getElementById('groups').innerHTML=groups.map(g=>{
+ const list=products.filter(p=>p.group===g.id);
+ const cards=list.length?list.map(p=>card(p,g,false)).join(''):[blank,blank].map(b=>card(b,g,true)).join('');
+ return `<section class="group band" id="${g.id}"><div class="wrap">
+  <div class="ghead"><div class="gicon">${ic[g.id]}</div><div><h2>${g.name}</h2>${g.sub?`<p>${g.sub}</p>`:''}</div><div class="count">${list.length||'—'}</div></div>
+  <div class="grid">${cards}</div>
+  ${list.length?'':'<p class="note">خانات فاضية، تنملي من ملف المنتجات.</p>'}
+ </div></section>`;
+}).join('');
+
+document.getElementById('chips').innerHTML=groups.map(g=>`<a href="#${g.id}">${g.name}</a>`).join('');
+}
+</script>
+</body>
+</html>
